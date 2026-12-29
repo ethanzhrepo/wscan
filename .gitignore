@@ -1,0 +1,11 @@
+/target
+Cargo.lock
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.keras
+*.h5
+.DS_Store

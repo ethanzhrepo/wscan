@@ -1,0 +1,26 @@
+[package]
+name = "wscan-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI binary for wscan AI model security scanner"
+
+[[bin]]
+name = "wscan"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+colored.workspace = true
+serde_json.workspace = true
+wscan-core.workspace = true
+wscan-formats.workspace = true
+wscan-analyzers.workspace = true
+wscan-sources.workspace = true
+wscan-mcp.workspace = true
+
+[dev-dependencies]
+byteorder.workspace = true
+zip.workspace = true
+flate2.workspace = true

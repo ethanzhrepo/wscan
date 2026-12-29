@@ -1,0 +1,25 @@
+# Example custom rule pack for `wscan scan <target> --rules rules/example-rules.toml`
+
+[[rules]]
+id = "CUSTOM-001"
+severity = "high"
+category = "prompt_injection"
+scope = "template"
+pattern = "(?i)(crashpad\\.exe|xmrig|monero|tor\\.exe)"
+title = "Known malware / cryptominer indicator in chat template"
+title_zh = "聊天模板命中已知木马或挖矿程序特征"
+description = "Template references a known malware or cryptominer artifact."
+description_zh = "聊天模板包含已知的木马或挖矿程序名称。"
+remediation = "Quarantine this model immediately."
+remediation_zh = "请立即隔离该模型，切勿加载。"
+
+[[rules]]
+id = "CUSTOM-002"
+severity = "medium"
+category = "supply_chain"
+scope = "code"
+pattern = "(?i)(discord\\.com/api/webhooks|api\\.telegram\\.org/bot)"
+title = "Webhook exfiltration endpoint in companion script"
+title_zh = "伴生脚本包含 Discord/Telegram Webhook 数据外传地址"
+description = "Companion script contains a chat webhook URL commonly abused for credential exfiltration."
+description_zh = "伴生代码包含常被用于回传窃取数据的 Webhook 接口。"

@@ -1,0 +1,16 @@
+[package]
+name = "wscan-sources"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Local, Hugging Face (HTTP Range), and Ollama model scanning sources for wscan"
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+reqwest.workspace = true
+walkdir.workspace = true
+wscan-core.workspace = true
+wscan-formats.workspace = true
+wscan-analyzers.workspace = true
