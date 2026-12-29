@@ -18,7 +18,7 @@ A model download can attack you in several ways, and most of them don't involve 
 You need a recent stable [Rust toolchain](https://rustup.rs).
 
 ```bash
-cargo install --git https://github.com/ethanzhrepo/wscan wscan-cli
+cargo install --locked --git https://github.com/ethanzhrepo/wscan wscan-cli
 ```
 
 Or build from source:
@@ -26,7 +26,7 @@ Or build from source:
 ```bash
 git clone https://github.com/ethanzhrepo/wscan.git
 cd wscan
-cargo build --release   # binary: target/release/wscan
+cargo build --release --locked   # binary: target/release/wscan
 ```
 
 ## Usage
